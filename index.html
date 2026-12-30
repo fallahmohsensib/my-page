@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محسن فلاح</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --iran-green: #1f8a3a;
+        --leaf: #2db34a;
+        --gold: #f4c430;
+        --gold-soft: #ffe08a;
+        --turquoise: #2ec4b6;
+        --turquoise-deep: #0e7c7b;
+        --ink: #0f2a24;
+        --paper: #f7f4e8;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: "Vazirmatn", system-ui, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 18% 12%, rgba(46, 196, 182, 0.35), transparent 34%),
+          radial-gradient(circle at 88% 8%, rgba(244, 196, 48, 0.42), transparent 32%),
+          radial-gradient(circle at 70% 88%, rgba(31, 138, 58, 0.28), transparent 40%),
+          linear-gradient(160deg, #e8f6ef 0%, var(--paper) 45%, #d9f3ee 100%);
+      }
+
+      .pattern {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.16;
+        background-image:
+          linear-gradient(30deg, #1f8a3a 12%, transparent 12.5%, transparent 87%, #1f8a3a 87.5%, #1f8a3a),
+          linear-gradient(150deg, #1f8a3a 12%, transparent 12.5%, transparent 87%, #1f8a3a 87.5%, #1f8a3a),
+          linear-gradient(30deg, #1f8a3a 12%, transparent 12.5%, transparent 87%, #1f8a3a 87.5%, #1f8a3a),
+          linear-gradient(150deg, #1f8a3a 12%, transparent 12.5%, transparent 87%, #1f8a3a 87.5%, #1f8a3a),
+          linear-gradient(60deg, #2ec4b622 25%, transparent 25.5%, transparent 75%, #2ec4b622 75%, #2ec4b622),
+          linear-gradient(60deg, #2ec4b622 25%, transparent 25.5%, transparent 75%, #2ec4b622 75%, #2ec4b622);
+        background-size: 48px 84px;
+        background-position: 0 0, 0 0, 24px 42px, 24px 42px, 0 0, 24px 42px;
+      }
+
+      main {
+        position: relative;
+        z-index: 1;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 20px;
+      }
+
+      .card {
+        width: min(560px, 100%);
+        padding: 42px 36px 36px;
+        border-radius: 28px;
+        background: rgba(255, 252, 244, 0.82);
+        border: 1px solid rgba(14, 124, 123, 0.18);
+        box-shadow:
+          0 20px 50px rgba(15, 42, 36, 0.12),
+          inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+      }
+
+      .ribbon {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 22px;
+      }
+
+      .ribbon span {
+        height: 8px;
+        flex: 1;
+        border-radius: 999px;
+      }
+
+      .ribbon span:nth-child(1) {
+        background: var(--iran-green);
+      }
+
+      .ribbon span:nth-child(2) {
+        background: var(--gold);
+      }
+
+      .ribbon span:nth-child(3) {
+        background: var(--turquoise);
+      }
+
+      .kicker {
+        display: inline-block;
+        margin-bottom: 10px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(46, 196, 182, 0.16);
+        color: var(--turquoise-deep);
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 5vw, 2.6rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        margin-bottom: 16px;
+      }
+
+      .intro {
+        font-size: 1.15rem;
+        line-height: 2;
+        color: #25433c;
+        margin-bottom: 28px;
+      }
+
+      .contact {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: #08332a;
+        font-weight: 700;
+        background: linear-gradient(90deg, var(--leaf) 0%, var(--turquoise) 55%, var(--gold) 160%);
+        padding: 14px 22px;
+        border-radius: 999px;
+        box-shadow: 0 10px 24px rgba(46, 196, 182, 0.28);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .contact:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 28px rgba(31, 138, 58, 0.28);
+      }
+
+      .mail {
+        margin-top: 14px;
+        font-size: 0.92rem;
+        color: #4a6a62;
+        direction: ltr;
+        text-align: right;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pattern" aria-hidden="true"></div>
+    <main>
+      <article class="card">
+        <div class="ribbon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="kicker">برنامه‌نویس</p>
+        <h1>محسن فلاح</h1>
+        <p class="intro">
+          برنامه‌نویسم؛ ساده و تمیز می‌سازم.<br />
+          پسره خوبیم :)
+        </p>
+        <a class="contact" href="mailto:fallah.mohsen@tara360.ir">تماس با من</a>
+        <p class="mail">fallah.mohsen@tara360.ir</p>
+      </article>
+    </main>
+  </body>
+</html>
